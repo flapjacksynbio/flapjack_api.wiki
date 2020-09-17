@@ -8,17 +8,25 @@ In addition to having the flapjack public site [flapjack](https://www.flapjack.o
 * docker-compose>=1.23.2
 
 #### Installation
-* `git clone https://github.com/SynBioUC/flapjack_api.git`
-* `cd flapWeb_api/`
-* `docker-compose -f docker-compose.dev.yml up --build`
-
+<pre>
+<code>
+$ git clone https://github.com/SynBioUC/flapjack_api.git
+$ cd flapWeb_api/
+$ docker-compose -f docker-compose.dev.yml up --build
+</code>
+</pre>
 #### Make migrations
-Enter to the docker container env:
-* `docker exec -it api bash`
-* Run the migrations (execute the SQL commands):
- `python manage.py migrate`
-
-#### Data base exploration
-* `docker exec -it api bash`
-* `psql -U guillermo -h db -d registry`
-* Password: 123456
+Enter to the docker container env and run migrations (execute the SQL commands):
+<pre>
+<code>
+$ docker exec -it api bash
+$ python manage.py migrate
+</code>
+</pre>
+#### Data base exploration. Use password = 123456
+<pre>
+<code>
+$ docker exec -it api bash
+$ psql -U guillermo -h db -d registry
+</code>
+</pre>
