@@ -2,9 +2,9 @@
 
 In addition to having the flapjack public site [flapjack](https://www.flapjack.org), users can install the system in their own servers or laptops. In order for this to work, you need to install the application in this back-end repository and also the interactive fron-end. 
 
-For a comprehensive documentation, you can access the [Flapjack backend documentation](https://github.com/SynBioUC/flapjack_api/blob/gh-pages/Flapjack_doc_backend.pdf) (in constant development).
+For a comprehensive documentation and deployment instructions, you can access the [Flapjack backend documentation](https://github.com/SynBioUC/flapjack_api/blob/gh-pages/Flapjack_doc_backend.pdf) (in constant development).
 
-This instructions cover the installation of the back-end, for installing the client go to [flapjack_frontend](https://github.com/SynBioUC/flapjack_frontend/).
+This instructions cover the **local installation** of the back-end, for installing the client go to [flapjack_frontend](https://github.com/SynBioUC/flapjack_frontend/).
 
 #### Install requirements
 * Git
