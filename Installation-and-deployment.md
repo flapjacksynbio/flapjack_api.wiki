@@ -16,7 +16,7 @@ This instructions cover the **local installation** of the back-end, for installi
 <code>
 git clone https://github.com/SynBioUC/flapjack_api.git
 cd flapjack_api/
-docker-compose -f docker-compose.dev.yml up --build
+docker-compose -f docker-compose.yml up --build
 </code>
 </pre>
 #### Make migrations
