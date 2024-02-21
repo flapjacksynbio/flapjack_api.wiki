@@ -14,23 +14,23 @@ This instructions cover the **local installation** of the back-end, for installi
 #### Installation
 <pre>
 <code>
-$ git clone https://github.com/SynBioUC/flapjack_api.git
-$ cd flapWeb_api/
-$ docker-compose -f docker-compose.dev.yml up --build
+git clone https://github.com/SynBioUC/flapjack_api.git
+cd flapjack_api/
+docker-compose -f docker-compose.dev.yml up --build
 </code>
 </pre>
 #### Make migrations
 Enter to the docker container env and run migrations (execute the SQL commands):
 <pre>
 <code>
-$ docker exec -it api bash
-$ python manage.py migrate
+docker exec -it api bash
+python manage.py migrate
 </code>
 </pre>
 #### Data base exploration. Use password = 123456
 <pre>
 <code>
-$ docker exec -it api bash
-$ psql -U guillermo -h db -d registry
+docker exec -it api bash
+psql -U guillermo -h db -d registry
 </code>
 </pre>
